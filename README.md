@@ -1,2 +1,16 @@
 # env-doctor-cli
-Zero-dependency Node.js CLI to audit .env files against .env.example and .gitignore for missing keys and placeholder leaks.
+
+Fast, zero-dependency `.env` configuration and `.gitignore` security auditor for Node.js, Python, and container projects.
+
+## Checks
+- Missing or empty variables compared with `.env.example`
+- Unreplaced placeholder values (`your_api_key`, `changeme`, `todo`)
+- `.gitignore` protection rules to prevent `.env` leaks
+
+## Usage
+```bash
+node env_doctor.mjs
+```
+
+## License
+MIT
